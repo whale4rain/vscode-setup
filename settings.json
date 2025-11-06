@@ -1,0 +1,204 @@
+{
+  "workbench.colorTheme": "Aura Dracula Spirit (Soft)",
+  //"workbench.activityBar.location": "hidden",
+  //"workbench.editor.showTabs": "single",
+  "workbench.statusBar.visible": false,
+  "workbench.startupEditor": "none",
+  "workbench.tips.enabled": false,
+  "editor.minimap.enabled": false,
+  "workbench.sideBar.location": "right",
+  "workbench.iconTheme": "symbols",
+  "material-icon-theme.hidesExplorerArrows": true,
+  "workbench.tree.enableStickyScroll": false,
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.tree.indent": 8,
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "explorer.decorations.badges": false,
+  "git.decorations.enabled": false,
+  //"window.zoomLevel": 3,
+  "window.customTitleBarVisibility": "never",
+  //"window.titleBarStyle": "native",
+  "workbench.settings.editor": "json",
+  "editor.fontFamily": "FiraCode Nerd Font,Consolas, 'Courier New', monospace",
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+  "editor.fontLigatures": true,
+  "editor.linkedEditing": true,
+  "extensions.autoUpdate": "onlyEnabledExtensions",
+  "extensions.ignoreRecommendations": true,
+  // "vim.easymotion": true,
+  // "vim.incsearch": true,
+  "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": true,
+  "vim.hlsearch": true,
+  "vim.foldfix": true,
+  "vim.highlightedyank.color": "rgb(230, 97, 89, 0.7)",
+  "vim.highlightedyank.textColor": "white",
+  "vim.smartRelativeLine": true,
+  "vim.insertModeKeyBindings": [
+    {
+      "keyboard.dispatch": "keyCode",
+      "before": ["j", "k"],
+      "after": ["<Esc>"]
+    },
+    {
+      "keyboard.dispatch": "keyCode",
+      "before": ["<Esc>"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "vim.visualModeKeyBindings": [
+    {
+      "keyboard.dispatch": "keyCode",
+      "before": ["j", "k"],
+      "after": ["<Esc>"]
+    },
+  ],
+  "vim.leader": "<space>",
+  "vim.handleKeys": {
+    "<C-a>": false,
+    "<C-f>": false,
+    "<C-c>": false,
+    "<C-v>": false,
+  },
+  "vim.normalModeKeyBindings": [
+    {
+      "before": ["leader", "w"],
+      "commands": ["workbench.action.files.save"]
+    },
+    {
+      "before": ["<leader>", "d"],
+      "after": ["d", "d"]
+    },
+    {
+      "before": ["<C-n>"],
+      "commands": [":nohl"]
+    },
+    {
+      "before": ["<leader>", ";"],
+      "commands": ["workbench.action.showCommands"],
+      "silent": true
+    },
+    {
+      "before": ["<leader>", "m"],
+      "commands": ["bookmarks.toggle"]
+    },
+    {
+      "before": ["<leader>", "w"],
+      "commands": [":w"],
+      "silent": true
+    },
+    {
+      "before": ["<leader>", "b"],
+      "commands": ["bookmarks.list"]
+    },
+    {
+      "before": [">"],
+      "commands": ["editor.action.indentLines"]
+    },
+    {
+      "before": ["<"],
+      "commands": ["editor.action.outdentLines"]
+    },
+    {
+      "before": ["<leader>", "k"],
+      "commands": ["editor.commands.showCommands"]
+    },
+    {
+      "before": ["<Leader>", "e"],
+      "commands": ["workbench.action.toggleSidebarVisibility"],
+      "when": "editorTextFocus || !inputFocus && !sideBarFocus"
+    },
+    // Close other editors (space + t)
+    {
+      "before": ["<Leader>", "t"],
+      "commands": ["workbench.action.closeOtherEditors"],
+      "when": "vim.mode == 'Normal' || vim.mode == 'Visual' && (editorTextFocus || !inputFocus)"
+    },
+    // Save and close (space + q)
+    {
+      "before": ["<Leader>", "q"],
+      "commands": [
+        "workbench.action.files.save",
+        "workbench.action.closeActiveEditor"
+      ]
+    },
+    // Code action (space + c + a)
+    {
+      "before": ["<Leader>", "c", "a"],
+      "commands": ["editor.action.codeAction"]
+    },
+    // Rename (space + r + n)
+    {
+      "before": ["<Leader>", "r", "n"],
+      "commands": ["editor.action.rename"],
+      "when": "editorHasRenameProvider && !editorReadonly"
+    },
+    // Split right (space + s)
+    {
+      "before": ["<Leader>", "s"],
+      "commands": ["workbench.action.splitEditorRight"]
+    },
+    // Split down (space + v)
+    {
+      "before": ["<Leader>", "v"],
+      "commands": ["workbench.action.splitEditorDown"]
+    },
+    // Goto symbol (space + g + s)
+    {
+      "before": ["<Leader>", "g", "s"],
+      "commands": ["workbench.action.gotoSymbol"]
+    },
+    // Quick open (space + f + f)
+    {
+      "before": ["<Leader>", "f", "f"],
+      "commands": ["workbench.action.quickOpen"]
+    },
+    // Reveal definition (space + g + d)
+    {
+      "before": ["<Leader>", "g", "d"],
+      "commands": ["editor.action.revealDefinition"]
+    },
+    // Go to references (space + g + r)
+    {
+      "before": ["<Leader>", "g", "r"],
+      "commands": ["editor.action.goToReferences"]
+    },
+    // Go to implementation (space + g + i)
+    {
+      "before": ["<Leader>", "g", "i"],
+      "commands": ["editor.action.goToImplementation"]
+    },
+    {
+      "before": ["<Leader>", "f"],
+      "commands": ["editor.action.formatDocument"]
+    }
+  ],
+  "editor.codeActionsOnSave": {
+    "source.addMissingImports": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "remote.SSH.remotePlatform": {
+    "arm.ics.xjtu-ants.net": "linux",
+    "remote.cnb.space": "linux"
+  },
+  "editor.smoothScrolling": true,
+  "editor.cursorBlinking": "smooth",
+  "editor.wordWrap": "on",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "go": true
+  },
+  "database-client.autoSync": true,
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+}
